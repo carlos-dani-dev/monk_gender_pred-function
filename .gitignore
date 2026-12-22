@@ -1,0 +1,4 @@
+# Saídas geradas (regeneráveis; podem conter dados de datasets com licença restrita, como o MST-E)
+outputs/
+__pycache__/
+*.pyc

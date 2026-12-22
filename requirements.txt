@@ -1,0 +1,18 @@
+# Testado com Python 3.11 e as versões abaixo (ambiente conda "mac").
+#
+# 1) PyTorch: instale ANTES, a versão certa para a sua GPU/CPU
+#    (https://pytorch.org/get-started/locally/). Ex.: CUDA 12.1:
+#      pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+#
+# 2) facenet-pytorch: instale SEM dependências — a versão 2.6.0 declara exigir
+#    torch<2.3 e numpy<2 e, sem --no-deps, rebaixaria o seu PyTorch:
+#      pip install facenet-pytorch==2.6.0 --no-deps
+#
+# 3) O resto:
+#      pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.0
+opencv-python>=4.8
+pillow>=10.0
+tqdm>=4.60
+requests>=2.0   # importado pelo facenet-pytorch
